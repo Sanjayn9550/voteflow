@@ -230,7 +230,7 @@ export default function App() {
   return (
     <div className="container">
       <header className="row space">
-        <h1>VoteFlow</h1>
+        <h1>VoteFlow v2</h1>
         {session && (
           <div className="row">
             <span className="muted">
